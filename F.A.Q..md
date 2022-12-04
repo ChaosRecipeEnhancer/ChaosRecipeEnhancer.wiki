@@ -1,3 +1,7 @@
+#### The stash tab overlay doesn't seem to stay on the screen or is non-intractable (and yes, I am running Windowed Full screen mode)
+
+In most cases, this is caused by running the Path of Exile game client in Administrator mode. To ensure it can operate well with our app, you will also have to run the Chaos Recipe Enhancer in Administrator mode. If this doesn't solve your issue, please post in our Discord or on the Issues page.
+
 #### The tool seems to not pick the right stash tabs
 
 Make sure you do NOT have "Remove-only Stash tabs" hidden. They will still be counted, even if you can't see them. That means the index will be off. 
@@ -33,6 +37,10 @@ Well, I contacted GGG but as usual they don't answer any questions regarding leg
 Although there are 2 points which could be problematic:
 1. The tool fetches data from PoE servers repeatedly, so they could think you are stressing the servers too much. That is why I limited the refresh rate a bit. One request per one second. 
 2. The tool manipulates your loot filter. I'm not sure if they are considered "game files" by GGG, personally I wouldn't consider them like that. The tool certainly doesn't interact with the game client in any way. But if you are unsure you can deactivate this feature and only use the overlay. 
+
+EDIT (December 2022 / Pre 3.20): Just want to confirm, yet again, that you cannot get banned for using this tool. We place certain limitations on what it can to do abide by [GGG's rules for 3rd party tools](https://www.pathofexile.com/developer/docs). Specifically, ensuring we abide by the 1-action limitation of our UI components (e.g. we cannot auto-fetch AND reload your local filter, that has to be a single separate button).
+
+Nobody has been banned by using this tool, and we will ensure we continue to communicate any changes made by GGG to their developer rules in case of any updates are needed by our users.
 
 ### Have another question that's not on this list?
 
