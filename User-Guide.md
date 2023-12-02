@@ -87,12 +87,6 @@ Unfortunately there is no possibility to automatically refresh your loot filter 
 
 The name of your PoE account (not the character).
 
-#### PoE Session ID
-
-Login at PoE website and copy it from your cookies (press F12). Every time you re-log at the website your SessionID gets refreshed. You can find an easy to use tutorial [here](http://www.vhpg.com/how-to-find-poe-session-id/). To prevent leaking your SessionID, it will only show dots.
-
-Don't share your SessionID with anyone.
-
 #### League
 
 The league you are playing in; we pre-load all the GGG-hosted leagues into the drop down menu. If you are playing in a custom league, you can check the "Custom League" combo box and it will allow you to manually input your league name. Please be mindful of the spelling on those custom leagues.
